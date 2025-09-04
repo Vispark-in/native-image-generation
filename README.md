@@ -42,12 +42,14 @@ Consider a simple shirt. It is photographed on a white background. This is usefu
 
 
 <img width="1030" height="910" alt="image" src="https://github.com/user-attachments/assets/42262c83-9d5e-41b4-b57c-218d2c208cfb" />
+
 ```Prompt: Put this jacket on a young male standing on a snowy mountain peak in the Himalayas, cinematic lighting.```
 
 <img width="800" height="1280" alt="image" src="https://github.com/user-attachments/assets/73836977-4cde-4a6b-9e22-de26cda7e565" />
 The AI understands the jacket. It understands the man, the snow, the light. It does not paste one on top of the other. It re-renders the scene as if it were true. The shadows fall correctly. The fabric creases with the cold. The man wears the jacket.
 
 <img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/4880b4a5-0bf4-4e35-ba42-b1d985151af8" />
+
 ```Prompt: Make it a professional product photoshoot```
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/2c719155-5946-44fc-b80e-8f37fbe8504a" />
@@ -62,6 +64,7 @@ The AI remembers. It is not a single command and a single result. It is a conver
 You start with a photograph of yourself.
 
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/2ae66bb0-2248-4aa9-9e48-8fab5047eb16" />
+
 ```Prompt: Add a cat on my shoulder```
 
 <img width="1184" height="864" alt="image" src="https://github.com/user-attachments/assets/fa8bcbb2-16b9-4a5c-b41c-cc2a9edc4922" />
@@ -79,6 +82,7 @@ You can see this for yourself. There is no cost to see the truth.
 Go to [Vispark Chat](https://chat.vispark.in). Speak to Vision. Ask it to create or to edit.
 
 [Chat with Vision](https://chat.vispark.in)
+
 
 For those who need to build, who need this power at scale, there is the [Vispark Lab](https://lab.vispark.in). There you will find the API. You will find the raw tools. You can put this engine to work.
 
